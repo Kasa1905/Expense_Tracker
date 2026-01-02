@@ -1,0 +1,17 @@
+{
+  "name": "expense-tracker-pro",
+  "version": "2.1.0",
+  "description": "Professional Expense Tracker with Node.js Backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
