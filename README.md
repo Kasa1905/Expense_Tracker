@@ -1,54 +1,51 @@
-# Professional Expense Tracker Pro (v2.1)
+# Expense Tracker Pro (v2.1)
 
-A visually stunning, full-stack Expense Tracker featuring a **Glassmorphism UI**, real-time **Charts**, and **Dark/Light Mode** support.
+A visually polished, full-stack Expense Tracker featuring a Glassmorphism UI, real-time charts, and Dark/Light mode support.
 
 ## ✨ Features
 
-- **🎨 Themes**: One-click toggle between Light and Dark modes. Preference is saved automatically.
-- **💎 Glassmorphism**: Modern frosted-glass aesthetics with animated background elements.
-- **📊 Real-Time Charts**: Interactive Doughnut chart visualizing expense categories.
-- **🚀 Node.js Backend**: REST API built with Express to handle data persistence.
-- **📱 Responsive**: Fluid layout that adapts perfectly to desktop and mobile screens.
+- Themes: one-click toggle between Light and Dark modes with saved preference.
+- Glassmorphism: modern frosted-glass visuals with animated background shapes.
+- Real-Time Charts: interactive doughnut chart for expense categories.
+- Node.js Backend: Express REST API for persistence.
+- Responsive: fluid layout for desktop and mobile.
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: HTML5, CSS3 (Variables, Animations), JavaScript (ES6+), Chart.js.
-- **Backend**: Node.js, Express.js.
-- **Persistence**: JSON file storage.
+- Frontend: HTML5, CSS3, JavaScript (ES6+), Chart.js.
+- Backend: Node.js, Express.js.
+- Persistence: JSON file storage.
 
 ## 📂 Project Structure
 
 ```
 expense-tracker/
-├── public/              # Static Frontend Assets
-│   ├── css/style.css    # Styles & Themes
-│   ├── js/script.js     # UI Logic & API calls
-│   └── index.html       # Main Layout
+├── public/              # Static frontend assets
+│   ├── css/style.css    # Styles & themes
+│   ├── js/script.js     # UI logic & API calls
+│   └── index.html       # Main layout
 ├── src/
-│   └── server.js        # Express API Server
+│   └── server.js        # Express API server
 ├── data/
-│   └── transactions.json # Data Store (Git ignored)
-├── package.json         # Dependencies & Scripts
+│   └── transactions.json # Data store (git ignored)
+├── package.json         # Dependencies & scripts
 └── README.md            # Documentation
 ```
 
 ## 🚀 How to Run
 
-1. **Install Dependencies**:
+1. Install dependencies:
    ```bash
    npm install
    ```
-
-2. **Start Server**:
+2. Start server:
    ```bash
    npm start
    ```
-
-3. **Open App**:
-   Visit `http://localhost:3000` in your browser.
+3. Open app at http://localhost:3000
 
 ## 📝 Git Ready
-This project is configured with a `.gitignore` file to ensure `node_modules` and sensitive env files are not committed.
+Project includes `.gitignore` to exclude `node_modules`, env files, and logs.
 
 ---
-*Professional Portfolio Project*
+Professional portfolio project.
