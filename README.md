@@ -44,6 +44,17 @@ expense-tracker/
    ```
 3. Open app at http://localhost:3000
 
+## ☁️ Deploying to Vercel
+
+- The project ships with `vercel.json` and a serverless API at `/api/transactions`.
+- Static assets live in `public/`; API is implemented in `api/transactions.js`.
+- Data is stored on the filesystem. On Vercel this uses `/tmp`, which is **ephemeral**—data resets when the function is cold-started. For persistence, wire up a database (e.g., PlanetScale/MySQL, Supabase/Postgres) and update the storage layer.
+- Deploy with:
+  ```bash
+  vercel
+  ```
+  or push to GitHub with Vercel Git integration enabled.
+
 ## 📝 Git Ready
 Project includes `.gitignore` to exclude `node_modules`, env files, and logs.
 

@@ -1,47 +1,21 @@
 const express = require('express');
 const cors = require('cors');
-const fs = require('fs');
 const path = require('path');
+const { ensureStorage, readData, writeData } = require('./storage');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Path Config
-const DATA_DIR = path.join(__dirname, '../data');
-const DATA_FILE = path.join(DATA_DIR, 'transactions.json');
 const PUBLIC_DIR = path.join(__dirname, '../public');
 
-// Ensure data directory exists
-if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-}
+// Ensure data directory exists (no-op on Vercel where /tmp is present)
+ensureStorage();
 
 // Middleware
 app.use(cors());
 app.use(express.json());
 app.use(express.static(PUBLIC_DIR)); // Serve static files from ../public
-
-// Helpers
-const readData = () => {
-    if (!fs.existsSync(DATA_FILE)) {
-        return [];
-    }
-    try {
-        const data = fs.readFileSync(DATA_FILE, 'utf8');
-        return JSON.parse(data);
-    } catch (err) {
-        console.error("Error reading data:", err);
-        return [];
-    }
-};
-
-const writeData = (data) => {
-    try {
-        fs.writeFileSync(DATA_FILE, JSON.stringify(data, null, 2));
-    } catch (err) {
-        console.error("Error writing data:", err);
-    }
-};
 
 // Routes
 

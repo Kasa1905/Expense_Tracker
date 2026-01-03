@@ -3,7 +3,7 @@
  * Handles state, API, Chart.js, and Theme Toggling.
  */
 
-const API_URL = 'http://localhost:3000/api/transactions';
+const API_URL = '/api/transactions';
 
 let transactions = [];
 let expenseChart = null;
